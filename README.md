@@ -1,6 +1,6 @@
-## :)
+[![sx4im on GitRanks: contrib rank #713 · top 0.1%](https://gitranks.com/badge/user/sx4im/rank.svg?by=contributions)](https://gitranks.com/profile/sx4im)
 
-ai engineer. building with ai. oss developer.
+ai engineer. building with ai. oss developer. 
 
 <p>
 <a href="https://www.linkedin.com/in/sx4im/"><img src="https://cdn.jsdelivr.net/gh/sx4im/sx4im@main/assets/icons8-linkedin-48.png" width="22" height="22" alt="LinkedIn" /></a>&nbsp;
