@@ -1,4 +1,4 @@
-[![sx4im on GitRanks: contrib rank #713 · top 0.1%](https://gitranks.com/badge/user/sx4im/rank.svg?by=contributions)](https://gitranks.com/profile/sx4im)
+[![sx4im on GitRanks: contrib rank #4 in Pakistan · top 0.1%](https://gitranks.com/badge/user/sx4im/rank.svg?by=contributions&scope=country)](https://gitranks.com/profile/sx4im/country)
 
 ai engineer. building with ai. oss developer. 
 
