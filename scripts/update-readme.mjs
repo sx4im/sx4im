@@ -8,6 +8,7 @@ const readmePath = resolve(__dirname, '../README.md');
 
 const USERNAME = 'sx4im';
 const EXCLUDED_REPOS = ['emmabostian/developer-portfolios'];
+const MIN_STARS = 1000;
 const token = process.env.GITHUB_TOKEN;
 
 const headers = {
@@ -103,7 +104,7 @@ async function fetchRepoDetails(repoMap) {
     return a.fullName.localeCompare(b.fullName);
   });
 
-  return repoEntries;
+  return repoEntries.filter(repo => repo.stars >= MIN_STARS);
 }
 
 function pullsUrl(fullName) {
@@ -111,7 +112,8 @@ function pullsUrl(fullName) {
 }
 
 function generateMarkdown(prs, repoMap, topRepos) {
-  const countLine = `${prs.length} merged prs across ${repoMap.size} repos`;
+  const shownMerged = topRepos.reduce((sum, repo) => sum + repo.prs.length, 0);
+  const countLine = `${shownMerged} merged prs across ${topRepos.length} repos`;
 
   const tableHeader = '| repo | stars | merged |\n|:--|--:|--:|';
   const tableRows = topRepos.map(repo => {
